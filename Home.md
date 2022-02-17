@@ -1,1 +1,1 @@
-Welcome to the debian-image-builder wiki!
+[Debian Image Builder Instructions](https://github.com/pyavitz/debian-image-builder#readme)
