@@ -1,1 +1,20 @@
-[Debian Image Builder Instructions](https://github.com/pyavitz/debian-image-builder#readme)
+### How to flash / update U-Boot
+
+* Allwinner
+```sh
+sudo dd if=u-boot-sunxi-with-spl.bin of=/dev/mmcblkX conv=fsync bs=1024 seek=8
+```
+* Amlogic
+```sh
+eMMC:
+sudo dd if=u-boot.bin of=/dev/mmcblkX bs=512 seek=1
+
+SDCARD:
+sudo dd if=u-boot.bin.sd.bin of=/dev/mmcblkX conv=fsync bs=1 count=442
+sudo dd if=u-boot.bin.sd.bin of=/dev/mmcblkX conv=fsync bs=512 skip=1 seek=1
+```
+* Rockchip
+```sh
+sudo dd if=idbloader.bin of=/dev/mmcblkX seek=64
+sudo dd if=u-boot.itb of=/dev/mmcblkX seek=16384
+```
