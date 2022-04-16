@@ -1,3 +1,4 @@
+### profile.txt
 Users can create a profile.txt file, which `make config` will read as your default choices.
 
 * 1) create file
