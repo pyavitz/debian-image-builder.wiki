@@ -14,15 +14,17 @@
 * tobetter = odroid (5.15.y and above)
 * raspberrypi = rpi (5.15.y and above)
 
-### How to build
+### How to build (examples)
 
-* Odroid N2 Example (odroid vendor kernel)
-* Change the kernel version: `5.15.40` to `4.9.y`
+* Odroid N2 (odroid vendor kernel)
 ```sh
-make kernel board=odroidn2 repo=hardkernel branch=odroidg12
+make kernel version=4.9.y board=odroidn2 repo=hardkernel branch=odroidg12
 ```
-* Odroid M1 Example (odroid mainline kernel)
-* Change the kernel version: `5.15.40` to `5.18.y`
+* Odroid M1 (odroid mainline kernel)
 ```sh
-make kernel board=odroidm1 repo=tobetter branch=odroid
-```  
+make kernel version=5.18.y board=odroidm1 repo=tobetter branch=odroid
+```
+* Raspberry Pi 4B
+```sh
+make kernel version=5.15.y board=raspi4 repo=raspberrypi branch=rpi
+```
