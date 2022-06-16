@@ -5,10 +5,9 @@ Supported: Le Potato, NanoPi NEO Plus2, NanoPC-T4, Odroid C4/N2/N2+, Radxa Zero 
 2. Boot from sdcard
 3. Execute: sudo write2mmc
 ```
-#### EEPROM
+#### Raspberry Pi Eeprom
 
 ```sh
-Raspberry Pi 4B EEPROM Helper Script
 Usage: deb-eeprom -h
 
 	-U	Upgrade eeprom package
