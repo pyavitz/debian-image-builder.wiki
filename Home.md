@@ -1,1 +1,1 @@
-## Debian Image Builder Wiki
+## Debian Image Builder
