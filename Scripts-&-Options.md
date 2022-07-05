@@ -50,7 +50,7 @@ If you decide to overclock the board, make sure you are using passive or active 
 echo "overclock=1" | sudo tee /etc/opt/overclock.txt
 sudo service tweaks restart
 ```
-#### Odroid N2 fan control
+#### Odroid N2/XU4 fan control
 Install script and service
 ```sh
 sudo wget https://raw.githubusercontent.com/pyavitz/scripts/master/fan-ctrl -P /usr/local/bin
@@ -81,7 +81,7 @@ sudo update-rc.d fan-ctrl defaults 2
 ```
 Set trip point
 ```sh
-Odroid N2 Trip Point
+Odroid Trip Point
 Usage: fan-ctrl -h
 
 	-6	65°C
