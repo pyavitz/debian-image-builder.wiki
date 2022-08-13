@@ -13,10 +13,10 @@ Bus 001 Device 048: ID 1b8e:c003 Amlogic, Inc. GX-CHIP
 ```sh
 sudo apt update; sudo apt install -y python3-pip fastboot
 sudo pip3 install pyamlboot --upgrade
-wget -cq https://github.com/pyavitz/debian-image-builder/raw/feature/files/boot/uboot/rz-fastboot-loader.bin
-wget -cq https://github.com/pyavitz/debian-image-builder/raw/feature/files/boot/uboot/rz-u-boot.bin
-boot-g12.py rz-fastboot-loader.bin
-sudo fastboot flash 0x200 rz-u-boot.bin
+wget -cq https://github.com/pyavitz/debian-image-builder/raw/feature/files/boot/uboot/radxazero/fastboot-loader.bin
+wget -cq https://github.com/pyavitz/debian-image-builder/raw/feature/files/boot/uboot/radxazero/u-boot.bin
+boot-g12.py fastboot-loader.bin
+sudo fastboot flash 0x200 u-boot.bin
 sudo fastboot reboot
 ```
 * **Radxa Zero:** Rev. 1.5 LED Overlay
