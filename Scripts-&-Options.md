@@ -43,9 +43,9 @@ Usage: governor -h
 A service runs 'governor -r' during boot.
 ```
 #### Overclocking
-* **NanoPC-T4, Odroid N2/+, Radxa Zero & ROCKPro64**
+* **Cubietruck, Cubox-i, NanoPC-T4, Odroid N2/+, Radxa Zero & ROCKPro64**
 
-If you decide to overclock the board, make sure you are using passive or active cooling.
+In some cases, an overlay may need to be applied.
 ```sh
 echo "overclock=1" | sudo tee /etc/opt/overclock.txt
 sudo service tweaks restart
