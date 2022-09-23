@@ -1,7 +1,7 @@
 * **Radxa Zero:** [Maskrom](https://wiki.radxa.com/Zero/dev/maskrom#Enable_maskrom) \ [Fastboot](https://wiki.radxa.com/Zero/dev/u-boot#Run_U-boot) \ [Wifi](https://github.com/pyavitz/debian-image-builder/tree/feature/patches/amlogic/rzero/wifi)
 
 ```sh
-You need to erase Android from; or flash mainline u-boot to; the eMMC before booting from SD.
+You may need to erase Android from; or flash mainline u-boot to; the eMMC before booting from SD.
 I found using fastboot to be the quickest and easiest method when using Linux.
 ```
 
@@ -19,8 +19,9 @@ boot-g12.py fastboot-loader.bin
 sudo fastboot flash 0x200 u-boot.bin
 sudo fastboot reboot
 ```
-* **Radxa Zero:** Rev. 1.5 LED Overlay
+* **Radxa Zero:** LED Overlay Support (rev 1.5 is gpio 10)
 ```sh
+fdtoverlays ../amlogic/overlays/meson-g12a-gpio-8-led.dtbo
 fdtoverlays ../amlogic/overlays/meson-g12a-gpio-10-led.dtbo
 ```
 * **Amlogic:** G12A/B SM1 Audio
