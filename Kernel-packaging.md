@@ -1,8 +1,7 @@
 ### Kernel packaging
 
-This is put together by a set of variables found in the `lib/boards/$board` file. Those variables are used to create another set of variables, which are sourced by the builddeb/mkdebian scripts.
-```sh
 pkgvars example:
+```sh
 device_tree="rk3399-nanopc-t4.dtb"
 platform="rockchip"
 series_name="rk3399"
@@ -15,11 +14,9 @@ boot_path="boot/rockchip/"
 install_devicetree="boot/rockchip/rk3399-nanopc-t4.dtb"
 install_overlays="boot/rockchip/"
 ```
-This helps to automate the process of building kernel packages for respective boards.
-
 ### Standard packaging
 
-The `standard_packaging=` switch can be found in the userdata.txt file and dictate the naming scheme of the kernel packages created. Using the above pkgvars in this example the following options would be available.
+The `standard_packaging=` switch can be found in the userdata.txt file and dictates the naming scheme of the kernel packages created. Using the above pkgvars in this example, the following options would be available.
 
 ```sh
 standard_packaging=1
