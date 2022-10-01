@@ -28,6 +28,6 @@ rockchip64-linux-image_$version_$arch.deb
 rockchip64-linux-headers_$version_$arch.deb
 ```
 
-Standard packaging is more dynamic and adds the Series of the SoC to the name of the package. At the end of the day it comes down to the user of the builder, so if you have no preference I would just use standard.
+Standard packaging is more dynamic and adds the Series of the SoC to the name of the package. Standard packaging is recommended.
 
 NOTE: These two naming conventions can not be intermingled. One must purge the other, before installing the new.
