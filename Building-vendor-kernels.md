@@ -8,11 +8,13 @@
 * hardkernel (odroid vendor kernel)
 * tobetter (odroid mainline kernel)
 * raspberrypi
+* radxa
 
 ### Branches
 * hardkernel = odroidg12 (4.9.y) odroidm1 (4.19.y)
 * tobetter = odroid (5.15.y and above)
 * raspberrypi = rpi (5.15.y and above)
+* radxa (check branches)
 
 ### How to build (examples)
 
@@ -27,4 +29,9 @@ make kernel version=5.18.y board=odroidm1 repo=tobetter branch=odroid
 * Raspberry Pi 4B
 ```sh
 make kernel version=5.15.y board=raspi4 repo=raspberrypi branch=rpi
+```
+
+* Radxa Rock5b
+```sh
+make kernel version=5.10-gen-rkr3.4 board=rock5b repo=radxa branch=linux
 ```
