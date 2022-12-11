@@ -50,7 +50,7 @@ In some cases, an overlay may need to be applied.
 echo "overclock=1" | sudo tee /etc/opt/overclock.txt
 sudo service tweaks restart
 ```
-#### Odroid N2/XU4 fan control
+#### Fan control (NanoPC-T4 an Odroid N2/XU4)
 Install script and service
 ```sh
 sudo wget https://raw.githubusercontent.com/pyavitz/scripts/master/fan-ctrl -P /usr/local/bin
@@ -58,9 +58,9 @@ sudo chmod +x $(command -v fan-ctrl)
 ```
 **Debian / Ubuntu**
 ```sh
-sudo tee /etc/systemd/system/odroid-fan-ctrl.service <<EOF
+sudo tee /etc/systemd/system/fan-ctrl.service <<EOF
 [Unit]
-Description=Odroid Fan Control
+Description=Fan Control
 ConditionPathExists=/usr/local/bin/fan-ctrl
 
 [Service]
@@ -71,7 +71,7 @@ RemainAfterExit=yes
 [Install]
 WantedBy=multi-user.target
 EOF
-sudo systemctl enable odroid-fan-ctrl
+sudo systemctl enable fan-ctrl
 ```
 **Devuan**
 ```sh
@@ -81,7 +81,7 @@ sudo update-rc.d fan-ctrl defaults 2
 ```
 Set trip point
 ```sh
-Odroid Trip Point
+Trip Points
 Usage: fan-ctrl -h
 
 	-6	65°C
