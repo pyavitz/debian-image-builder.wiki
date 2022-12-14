@@ -2,7 +2,8 @@
 
 ### Supported boards
 * Odroid C4/HC4/M1/N2/N2+
-* Raspberry Pi 4B
+* Raspberry Pi
+* Radxa Rock5B
 
 ### Repositories
 * hardkernel (odroid vendor kernel)
@@ -26,7 +27,7 @@ make kernel version=4.9.y board=odroidn2 repo=hardkernel branch=odroidg12
 ```sh
 make kernel version=5.18.y board=odroidm1 repo=tobetter branch=odroid
 ```
-* Raspberry Pi 4B
+* Raspberry Pi
 ```sh
 make kernel version=5.15.y board=raspi4 repo=raspberrypi branch=rpi
 ```
