@@ -24,16 +24,3 @@ sudo fastboot reboot
 fdtoverlays ../amlogic/overlays/meson-g12a-gpio-8-led.dtbo
 fdtoverlays ../amlogic/overlays/meson-g12a-gpio-10-led.dtbo
 ```
-* **Amlogic:** G12A/B SM1 Audio
-```sh
-sudo amixer sset 'FRDDR_A SINK 1 SEL' 'OUT 1'
-sudo amixer sset 'FRDDR_A SRC 1 EN' 'on'
-sudo amixer sset 'TDMOUT_B SRC SEL' 'IN 0'
-sudo amixer sset 'TOHDMITX I2S SRC' 'I2S B'
-sudo amixer sset 'TOHDMITX' 'on'
-sudo amixer sset 'FRDDR_B SINK 1 SEL' 'OUT 2'
-sudo amixer sset 'FRDDR_B SRC 1 EN' 'on'
-sudo amixer sset 'FRDDR_C SINK 1 SEL' 'OUT 3'
-sudo amixer sset 'FRDDR_C SRC 1 EN' 'on'
-sudo alsactl store
-```
