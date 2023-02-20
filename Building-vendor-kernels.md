@@ -21,18 +21,18 @@
 
 * Odroid N2 (odroid vendor kernel)
 ```sh
-make kernel version=4.9.y board=odroidn2 repo=hardkernel branch=odroidg12
+make kernel version=4.9.y board=odroidn2 github=hardkernel repo=linux branch=odroidg12
 ```
 * Odroid M1 (odroid mainline kernel)
 ```sh
-make kernel version=5.18.y board=odroidm1 repo=tobetter branch=odroid
+make kernel version=5.18.y board=odroidm1 github=tobetter repo=linux branch=odroid
 ```
 * Raspberry Pi
 ```sh
-make kernel version=5.15.y board=raspi4 repo=raspberrypi branch=rpi
+make kernel version=5.15.y board=raspi4 github=raspberrypi repo=linux branch=rpi
 ```
 
 * Radxa Rock5b
 ```sh
-make kernel version=5.10-gen-rkr3.4 board=rock5b repo=radxa branch=linux
+make kernel version=5.10-gen-rkr3.4 board=rock5b github=radxa repo=kernel branch=linux
 ```
