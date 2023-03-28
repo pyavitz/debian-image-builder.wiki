@@ -1,3 +1,25 @@
+* **Odroid N2/+**: Remove Petitboot
+```sh
+Add overlay to /boot/extlinux/extlinux.conf
+fdtoverlays ../amlogic/overlays/odroidn2/meson-g12b-odroid-n2-spi.dtbo
+
+Petitboot: select exit to shell and erase /dev/mtd{0,1,2,3}
+flash_eraseall /dev/mtd0
+flash_eraseall /dev/mtd1
+flash_eraseall /dev/mtd2
+flash_eraseall /dev/mtd3
+reboot
+
+odroid: ~  $ lsblk
+NAME         MAJ:MIN RM   SIZE RO TYPE MOUNTPOINTS
+mtdblock0     31:0    0     8M  0 disk
+
+Flash u-boot to /dev/mtdblock0
+sudo dd if=/lib/u-boot/u-boot.bin of=/dev/mtdblock0
+
+Boot order: usb sd emmc
+```
+
 * **Radxa Zero:** [Maskrom](https://wiki.radxa.com/Zero/dev/maskrom#Enable_maskrom) \ [Fastboot](https://wiki.radxa.com/Zero/dev/u-boot#Run_U-boot) \ [Wifi](https://github.com/pyavitz/debian-image-builder/tree/feature/patches/amlogic/rzero/wifi)
 
 ```sh
