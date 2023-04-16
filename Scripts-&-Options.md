@@ -1,6 +1,10 @@
+Most of the scripts listed below are now available in `menu-config`
+
+---
+
 #### Write to eMMC
+This is in the middle of a rewrite and although it works for the most part on most boards, it has many limitations.
 ```sh
-Supported: Le Potato, NanoPi NEO Plus2, NanoPC-T4, Odroid C4/N2/N2+/XU4, Radxa Zero & Renegade
 1. Attach eMMC module       # In some cases the module may need to be attached after boot
 2. Boot from sdcard
 3. Execute: sudo write2mmc
