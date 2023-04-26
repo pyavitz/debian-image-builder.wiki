@@ -3,11 +3,11 @@ Most of the scripts listed below are now available in `menu-config`
 ---
 
 #### Write to eMMC
-This is in the middle of a rewrite and although it works for the most part on most boards, it has many limitations.
 ```sh
 1. Attach eMMC module       # In some cases the module may need to be attached after boot
 2. Boot from sdcard
 3. Execute: sudo write2mmc
+4. Follow the instructions
 ```
 #### Raspberry Pi Eeprom
 
