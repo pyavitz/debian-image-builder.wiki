@@ -11,7 +11,7 @@ Users can create a profile.txt file, which `make config` will read as your defau
 NAME=""
 USERNAME=""
 PASSWORD=""
-VERSION=""             # Options: $LTS1 / $LTS2 / $STABLE
+VERSION=""             # Options: $LTS1: 5.15 / $LTS2: 6.1 / $STABLE: 6.x.y
 NETWORKMANAGER="0"
 USERACCT="0"           # Create user during first boot (bypass the user information above)
 LOCALE=""
