@@ -12,6 +12,7 @@ flash_eraseall /dev/mtd2
 flash_eraseall /dev/mtd3
 reboot
 
+Check /dev/mtdblock0
 odroid: ~  $ lsblk
 NAME         MAJ:MIN RM   SIZE RO TYPE MOUNTPOINTS
 mtdblock0     31:0    0     8M  0 disk
@@ -19,9 +20,12 @@ mtdblock0     31:0    0     8M  0 disk
 Flash u-boot to /dev/mtdblock0
 sudo dd if=/lib/u-boot/u-boot.bin of=/dev/mtdblock0
 
-Boot order: usb sd emmc
+Remove overlay from /boot/extlinux/extlinux.conf
+#fdtoverlays ../amlogic/overlays/odroidn2/meson-g12b-odroid-n2-spi.dtbo
 
-Remove the overlay and reboot the unit.
+Reboot the unit...
+
+Boot order: usb sd emmc
 ```
 
 * **Radxa Zero:** [Maskrom](https://wiki.radxa.com/Zero/dev/maskrom#Enable_maskrom) \ [Fastboot](https://wiki.radxa.com/Zero/dev/u-boot#Run_U-boot) \ [Wifi](https://github.com/pyavitz/debian-image-builder/tree/feature/patches/amlogic/rzero/wifi)
