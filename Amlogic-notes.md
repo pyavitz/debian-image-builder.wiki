@@ -2,7 +2,7 @@
 
 ```sh
 Add overlay to /boot/extlinux/extlinux.conf
-fdtoverlays ../amlogic/overlays/odroidn2/meson-g12b-odroid-n2-spi.dtbo
+fdtoverlays ../amlogic/overlays/meson-g12b-odroid-n2-spi.dtbo
 
 Load the PMENU:
 Petitboot: select exit to shell and erase /dev/mtd{0,1,2,3}
@@ -21,7 +21,7 @@ Flash u-boot to /dev/mtdblock0
 sudo dd if=/lib/u-boot/u-boot.bin of=/dev/mtdblock0
 
 Remove overlay from /boot/extlinux/extlinux.conf
-#fdtoverlays ../amlogic/overlays/odroidn2/meson-g12b-odroid-n2-spi.dtbo
+#fdtoverlays ../amlogic/overlays/meson-g12b-odroid-n2-spi.dtbo
 
 Reboot the unit...
 
@@ -51,6 +51,6 @@ sudo fastboot reboot
 ```
 * **Radxa Zero:** LED Overlay Support (rev 1.5 is gpio 10)
 ```sh
-fdtoverlays ../amlogic/overlays/meson-g12a-gpio-8-led.dtbo
-fdtoverlays ../amlogic/overlays/meson-g12a-gpio-10-led.dtbo
+fdtoverlays ../amlogic/overlays/meson-g12a-radxa-zero-gpio-8-led.dtbo
+fdtoverlays ../amlogic/overlays/meson-g12a-radxa-zero-gpio-10-led.dtbo
 ```
