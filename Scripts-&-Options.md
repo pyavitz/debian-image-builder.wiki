@@ -54,7 +54,7 @@ In some cases, an overlay may need to be applied.
 echo "overclock=1" | sudo tee /etc/opt/overclock.txt
 sudo service tweaks restart
 ```
-#### Fan control (NanoPC-T4 an Odroid N2/XU4)
+#### Fan control (Odroid N2/XU4) (OBSOLETE! Use the menu-config)
 Install script and service
 ```sh
 sudo wget https://raw.githubusercontent.com/pyavitz/scripts/master/fan-ctrl -P /usr/local/bin
