@@ -83,7 +83,7 @@ sudo wget -cq https://raw.githubusercontent.com/pyavitz/scripts/master/fan-ctrl.
 sudo chmod +x /etc/init.d/fan-ctrl
 sudo update-rc.d fan-ctrl defaults 2
 ```
-Set trip point
+**Set trip point**
 ```sh
 Trip Points
 Usage: fan-ctrl -h
