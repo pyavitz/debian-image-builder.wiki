@@ -27,8 +27,10 @@ Reboot the unit ...
 
 Boot order: usb sd emmc
 ```
-* **Update SPI**
+* **Update SPI**:
 ```sh
+Depends: sudo apt install -y mtd-utils
+
 Add overlay to /boot/extlinux/extlinux.conf
 fdtoverlays ../amlogic/overlays/meson-g12b-odroid-n2-spi.dtbo
 
