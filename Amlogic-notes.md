@@ -23,11 +23,37 @@ sudo dd if=/lib/u-boot/u-boot.bin of=/dev/mtdblock0
 Remove overlay from /boot/extlinux/extlinux.conf
 #fdtoverlays ../amlogic/overlays/meson-g12b-odroid-n2-spi.dtbo
 
-Reboot the unit...
+Reboot the unit ...
 
 Boot order: usb sd emmc
 ```
+* **Update SPI**
+```sh
+Add overlay to /boot/extlinux/extlinux.conf
+fdtoverlays ../amlogic/overlays/meson-g12b-odroid-n2-spi.dtbo
 
+Reboot the unit ...
+
+odroid: ~  $ ls /dev/mtd*
+/dev/mtd0  /dev/mtd0ro  /dev/mtdblock0
+
+sudo flash_eraseall /dev/mtd0
+
+Result:
+Erasing 8192 Kibyte @ 0 -- 100 % complete
+
+sudo dd if=/lib/u-boot/u-boot.bin of=/dev/mtdblock0
+
+Result:
+2252+1 records in
+2252+1 records out
+1153392 bytes (1.2 MB, 1.1 MiB) copied, 16.2089 s, 71.2 kB/s
+
+Remove overlay from /boot/extlinux/extlinux.conf
+#fdtoverlays ../amlogic/overlays/meson-g12b-odroid-n2-spi.dtbo
+
+Reboot the unit ... done.
+```
 * **Radxa Zero:** [Maskrom](https://wiki.radxa.com/Zero/dev/maskrom#Enable_maskrom) \ [Fastboot](https://wiki.radxa.com/Zero/dev/u-boot#Run_U-boot) \ [Wifi](https://github.com/pyavitz/debian-image-builder/tree/feature/patches/amlogic/rzero/wifi)
 
 ```sh
