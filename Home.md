@@ -1,6 +1,6 @@
 ## Debian Image Builder
 
-### profile.txt
+### Builder profile
 Users can create a profile.txt file, which `make config` will read as your default choices.
 
 * 1) create file
@@ -35,4 +35,9 @@ LOCALE="en_US.UTF-8"
 TIMEZONE="America/New_York"
 USER_NAMESERVER1="8.8.8.8"
 USER_NAMESERVER2="8.8.4.4"
+```
+
+### Write img
+```sh
+sudo dd if=yourimg.img of=/dev/xxxx bs=24M conv=fsync status=progress
 ```
