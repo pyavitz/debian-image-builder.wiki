@@ -37,7 +37,7 @@ USER_NAMESERVER1="8.8.8.8"
 USER_NAMESERVER2="8.8.4.4"
 ```
 
-### Write img
+### Flash image
 ```sh
 sudo dd if=yourimg.img of=/dev/xxxx bs=24M conv=fsync status=progress
 ```
