@@ -1,5 +1,3 @@
-## Debian Image Builder
-
 ### Builder profile
 Users can create a profile.txt file, which `make config` will read as your default choices.
 
