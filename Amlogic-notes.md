@@ -1,4 +1,5 @@
-* **Odroid N2/+**: Remove Petitboot
+### Odroid N2/+
+* **Remove Petitboot**
 
 ```sh
 Add overlay to /boot/extlinux/extlinux.conf
@@ -27,7 +28,7 @@ Reboot the unit ...
 
 Boot order: usb sd emmc
 ```
-* **Update SPI**:
+* **Update SPI**
 ```sh
 Depends: sudo apt install -y mtd-utils
 
@@ -56,7 +57,8 @@ Remove overlay from /boot/extlinux/extlinux.conf
 
 Reboot the unit ... done.
 ```
-* **Radxa Zero:** [Maskrom](https://wiki.radxa.com/Zero/dev/maskrom#Enable_maskrom) \ [Fastboot](https://wiki.radxa.com/Zero/dev/u-boot#Run_U-boot) \ [Wifi](https://github.com/pyavitz/debian-image-builder/tree/feature/patches/amlogic/rzero/wifi)
+### Radxa Zero
+* **[Maskrom](https://wiki.radxa.com/Zero/dev/maskrom#Enable_maskrom) \ [Fastboot](https://wiki.radxa.com/Zero/dev/u-boot#Run_U-boot) \ [Wifi](https://github.com/pyavitz/debian-image-builder/tree/feature/patches/amlogic/rzero/wifi)**
 
 ```sh
 You may need to erase Android from; or flash mainline u-boot to; the eMMC before booting from SD.
@@ -77,7 +79,7 @@ sudo boot-g12.py fastboot-loader.bin
 sudo fastboot flash 0x200 u-boot.bin
 sudo fastboot reboot
 ```
-* **Radxa Zero:** LED Overlay Support (rev 1.5 is gpio 10)
+* **LED Overlay Support (rev 1.5 is gpio 10)**
 ```sh
 fdtoverlays ../amlogic/overlays/meson-g12a-radxa-zero-gpio-8-led.dtbo
 fdtoverlays ../amlogic/overlays/meson-g12a-radxa-zero-gpio-10-led.dtbo
