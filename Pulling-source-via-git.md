@@ -1,4 +1,4 @@
-### Create a git.txt file and input you information
+### Create a git.txt file and input your information
 
 Example
 
