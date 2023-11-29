@@ -15,10 +15,4 @@ GIT_BLOB="blob"
 # git patching (set to true to enable)
 GIT_PATCHING="false"
 GIT_PATCHDIR="patches/git/${BOARD}/${GIT_REPO}-${GIT_BRANCH}"
-
-# linux patching (should be set to false)
-LINUX_PATCHING="false"
-
-# optional (add defconfig to defconfig dir.)
-LINUX_DEFCONFIG="myconfig_defconfig"
 ```
