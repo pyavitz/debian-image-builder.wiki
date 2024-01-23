@@ -1,3 +1,15 @@
+### USB Boot
+```sh
+make usbboot board=$board
+
+Flash the img created to an SDCARD, insert both the USB drive and SDCARD into the unit and power on.
+
+On the Odroid N2 you can also remove petitboot and replace it with u-boot. Although I have had success
+doing it this way, I have also had fails, so I can't really recommend it.
+
+Recovery; https://wiki.odroid.com/odroid-n2/os_images/petitboot
+```
+
 ### Odroid N2/+
 * **Remove Petitboot**
 
