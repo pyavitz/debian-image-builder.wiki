@@ -3,7 +3,8 @@
 make all board=$board
 make usbboot board=$board
 
-Flash the IMG to an USB drive and latter to an SD card, insert both the USB drive and SD card into the unit and power on.
+Flash the IMG to an USB drive and latter to an SD card, insert both the USB drive and SD card into the
+unit and power on.
 
 On the Odroid N2 you can also remove petitboot and replace it with u-boot. Although I have had success
 doing it this way, I have also had fails.
