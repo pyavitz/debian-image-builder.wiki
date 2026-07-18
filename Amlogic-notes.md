@@ -12,13 +12,11 @@ doing it this way, I have also had fails.
 Recovery; https://wiki.odroid.com/odroid-n2/os_images/petitboot
 ```
 
-### Odroid N2/+
-* **Remove Petitboot**
-
-```sh
-NOTE: Detach eMMC module and boot from SDCARD. This will not work correctly if the module is still
+### Odroid N2/+ (Remove Petitboot)
+* Detach eMMC module and boot from SDCARD. This will not work correctly if the module is still
       attached to the unit.
 
+```sh
 Add overlay to /boot/extlinux/extlinux.conf
 fdtoverlays ../amlogic/overlays/meson-g12b-odroid-n2-spi.dtbo
 
